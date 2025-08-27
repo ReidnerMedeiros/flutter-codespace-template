@@ -1,0 +1,16 @@
+{
+    "name": "Flutter Dev Container",
+    "build":{
+        "dockerfile": "Dockerfile"
+    },
+    "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+    },
+    "extensions": [
+        "dart-code.flutter",
+        "dart-code.dart-code"
+    ],
+    "forwardPorts": [5000],
+    "postCreateCommand": "flutter doctor && flutter config --enable-web",
+    "remoteUser": "vscode"
+}
